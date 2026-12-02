@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "winterlanddimensions:safari_normal",
+    "winterlanddimensions:safari_fire",
+    "winterlanddimensions:safari_water",
+    "winterlanddimensions:safari_electric",
+    "winterlanddimensions:safari_grass",
+    "winterlanddimensions:safari_ice",
+    "winterlanddimensions:safari_fighting",
+    "winterlanddimensions:safari_poison",
+    "winterlanddimensions:safari_ground",
+    "winterlanddimensions:safari_flying",
+    "winterlanddimensions:safari_psychic",
+    "winterlanddimensions:safari_bug",
+    "winterlanddimensions:safari_rock",
+    "winterlanddimensions:safari_ghost",
+    "winterlanddimensions:safari_dragon",
+    "winterlanddimensions:safari_dark",
+    "winterlanddimensions:safari_steel",
+    "winterlanddimensions:safari_fairy"
+  ]
+}

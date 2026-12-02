@@ -1,0 +1,8 @@
+{
+  "type": "winterlanddimensions:safari_zone",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "winterlanddimensions:safari",
+    "biome_source": { "type": "winterlanddimensions:safari" }
+  }
+}

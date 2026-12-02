@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "antan.winterlanddimensions.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BackgroundRendererMixin", "BiomeColorsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

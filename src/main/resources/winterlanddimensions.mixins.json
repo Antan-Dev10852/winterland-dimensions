@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "antan.winterlanddimensions.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChunkGeneratorMixin",
+    "LivingEntityMixin",
+    "PlacedFeatureMixin",
+    "PlayerEntityMixin",
+    "ResourcePackManagerMixin",
+    "WorldMixin",
+    "compat.PrimalWinterConfigMixin",
+    "structure.StructureFloatMixin",
+    "structure.StructureMixin",
+    "structure.StructurePlacementCalculatorAccessor",
+    "structure.StructurePlacementMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

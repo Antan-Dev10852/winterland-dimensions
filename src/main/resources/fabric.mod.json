@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "winterlanddimensions",
+  "version": "${version}",
+  "name": "Winterland Dimensions",
+  "description": "Administrator-controlled Primordial Winter and Pokemon Safari Zone dimensions.",
+  "authors": ["antan"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/winterlanddimensions/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [{ "adapter": "kotlin", "value": "antan.winterlanddimensions.WinterlandDimensions" }],
+    "client": [{ "adapter": "kotlin", "value": "antan.winterlanddimensions.client.WinterlandDimensionsClient" }]
+  },
+  "mixins": [
+    "winterlanddimensions.mixins.json",
+    { "config": "winterlanddimensions.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=1.13.1+kotlin.2.1.10"
+  },
+  "suggests": {
+    "cobblemon": ">=1.8.4",
+    "primalwinter": "*",
+    "terralith": "*",
+    "biomeswevegone": "*",
+    "mysticsbiomes": "*"
+  }
+}

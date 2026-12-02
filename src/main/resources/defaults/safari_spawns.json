@@ -1,0 +1,3412 @@
+{
+ "entries": [
+  {
+   "species": "rattata",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 10
+  },
+  {
+   "species": "pidgey",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 10
+  },
+  {
+   "species": "sentret",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 9
+  },
+  {
+   "species": "zigzagoon",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 9
+  },
+  {
+   "species": "bidoof",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 9
+  },
+  {
+   "species": "lillipup",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 9
+  },
+  {
+   "species": "bunnelby",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 8
+  },
+  {
+   "species": "eevee",
+   "types": [
+    "normal"
+   ],
+   "bucket": "rare",
+   "level": "10-25",
+   "weight": 2
+  },
+  {
+   "species": "snorlax",
+   "types": [
+    "normal"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.5
+  },
+  {
+   "species": "kangaskhan",
+   "types": [
+    "normal"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "tauros",
+   "types": [
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "15-35",
+   "weight": 4
+  },
+  {
+   "species": "miltank",
+   "types": [
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "15-35",
+   "weight": 4
+  },
+  {
+   "species": "ditto",
+   "types": [
+    "normal"
+   ],
+   "bucket": "rare",
+   "level": "15-35",
+   "weight": 1.5
+  },
+  {
+   "species": "chansey",
+   "types": [
+    "normal"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1
+  },
+  {
+   "species": "audino",
+   "types": [
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3
+  },
+  {
+   "species": "skwovet",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 8
+  },
+  {
+   "species": "lechonk",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 8
+  },
+  {
+   "species": "smeargle",
+   "types": [
+    "normal"
+   ],
+   "bucket": "rare",
+   "level": "15-35",
+   "weight": 1
+  },
+  {
+   "species": "teddiursa",
+   "types": [
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "vulpix",
+   "types": [
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "growlithe",
+   "types": [
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "ponyta",
+   "types": [
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 5
+  },
+  {
+   "species": "slugma",
+   "types": [
+    "fire"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8,
+   "habitat": "cave"
+  },
+  {
+   "species": "numel",
+   "types": [
+    "fire",
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "torkoal",
+   "types": [
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "magmar",
+   "types": [
+    "fire"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 2
+  },
+  {
+   "species": "houndour",
+   "types": [
+    "dark",
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "litleo",
+   "types": [
+    "fire",
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "salandit",
+   "types": [
+    "poison",
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "sizzlipede",
+   "types": [
+    "fire",
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "rolycoly",
+   "types": [
+    "rock"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "larvesta",
+   "types": [
+    "bug",
+    "fire"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "heatmor",
+   "types": [
+    "fire"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "turtonator",
+   "types": [
+    "fire",
+    "dragon"
+   ],
+   "bucket": "ultra-rare",
+   "level": "30-45",
+   "weight": 0.5
+  },
+  {
+   "species": "charcadet",
+   "types": [
+    "fire"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "magby",
+   "types": [
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "10-20",
+   "weight": 3
+  },
+  {
+   "species": "magikarp",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 10,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "goldeen",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "psyduck",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "poliwag",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "marill",
+   "types": [
+    "water",
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "wooper",
+   "types": [
+    "water",
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "tentacool",
+   "types": [
+    "water",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9,
+   "habitat": "ocean"
+  },
+  {
+   "species": "staryu",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7,
+   "habitat": "ocean"
+  },
+  {
+   "species": "horsea",
+   "types": [
+    "water"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5,
+   "habitat": "ocean"
+  },
+  {
+   "species": "corsola",
+   "types": [
+    "water",
+    "rock"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "habitat": "ocean"
+  },
+  {
+   "species": "luvdisc",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6,
+   "habitat": "ocean"
+  },
+  {
+   "species": "wailmer",
+   "types": [
+    "water"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4,
+   "habitat": "ocean"
+  },
+  {
+   "species": "lapras",
+   "types": [
+    "water",
+    "ice"
+   ],
+   "bucket": "ultra-rare",
+   "level": "30-45",
+   "weight": 0.5,
+   "habitat": "ocean"
+  },
+  {
+   "species": "dratini",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "15-30",
+   "weight": 1,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "krabby",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "habitat": "coastal"
+  },
+  {
+   "species": "shellder",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7,
+   "habitat": "coastal"
+  },
+  {
+   "species": "wingull",
+   "types": [
+    "water",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "habitat": "coastal"
+  },
+  {
+   "species": "slowpoke",
+   "types": [
+    "water",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5,
+   "habitat": "coastal"
+  },
+  {
+   "species": "squirtle",
+   "types": [
+    "water"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5,
+   "habitat": "coastal"
+  },
+  {
+   "species": "totodile",
+   "types": [
+    "water"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "mudkip",
+   "types": [
+    "water"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "froakie",
+   "types": [
+    "water"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "feebas",
+   "types": [
+    "water"
+   ],
+   "bucket": "ultra-rare",
+   "level": "10-20",
+   "weight": 0.5,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "mantine",
+   "types": [
+    "water",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1,
+   "habitat": "ocean"
+  },
+  {
+   "species": "wiglett",
+   "types": [
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7,
+   "habitat": "coastal"
+  },
+  {
+   "species": "pikachu",
+   "types": [
+    "electric"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "voltorb",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "magnemite",
+   "types": [
+    "electric",
+    "steel"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "electrike",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "shinx",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "mareep",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "plusle",
+   "types": [
+    "electric"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "minun",
+   "types": [
+    "electric"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "blitzle",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "joltik",
+   "types": [
+    "bug",
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "elekid",
+   "types": [
+    "electric"
+   ],
+   "bucket": "rare",
+   "level": "15-25",
+   "weight": 2,
+   "weather": "thunder"
+  },
+  {
+   "species": "electabuzz",
+   "types": [
+    "electric"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5,
+   "weather": "thunder"
+  },
+  {
+   "species": "pawmi",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "tynamo",
+   "types": [
+    "electric"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "weather": "thunder"
+  },
+  {
+   "species": "helioptile",
+   "types": [
+    "electric",
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "time": "day"
+  },
+  {
+   "species": "rotom",
+   "types": [
+    "electric",
+    "ghost"
+   ],
+   "bucket": "ultra-rare",
+   "level": "20-35",
+   "weight": 0.5,
+   "time": "night"
+  },
+  {
+   "species": "emolga",
+   "types": [
+    "electric",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "dedenne",
+   "types": [
+    "electric",
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "yamper",
+   "types": [
+    "electric"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "tadbulb",
+   "types": [
+    "electric"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "weather": "thunder"
+  },
+  {
+   "species": "oddish",
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9,
+   "time": "night"
+  },
+  {
+   "species": "bellsprout",
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "bulbasaur",
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5
+  },
+  {
+   "species": "chikorita",
+   "types": [
+    "grass"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5
+  },
+  {
+   "species": "treecko",
+   "types": [
+    "grass"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5
+  },
+  {
+   "species": "turtwig",
+   "types": [
+    "grass"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1.5
+  },
+  {
+   "species": "hoppip",
+   "types": [
+    "grass",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "sunkern",
+   "types": [
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "time": "day"
+  },
+  {
+   "species": "seedot",
+   "types": [
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "shroomish",
+   "types": [
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "roselia",
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "budew",
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "5-15",
+   "weight": 6
+  },
+  {
+   "species": "cottonee",
+   "types": [
+    "grass",
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "petilil",
+   "types": [
+    "grass"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "tangela",
+   "types": [
+    "grass"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "exeggcute",
+   "types": [
+    "grass",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "skiddo",
+   "types": [
+    "grass"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "phantump",
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "time": "night"
+  },
+  {
+   "species": "bounsweet",
+   "types": [
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "smoliv",
+   "types": [
+    "grass",
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "tropius",
+   "types": [
+    "grass",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1
+  },
+  {
+   "species": "leafeon",
+   "types": [
+    "grass"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3
+  },
+  {
+   "species": "swinub",
+   "types": [
+    "ice",
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9
+  },
+  {
+   "species": "snorunt",
+   "types": [
+    "ice"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "spheal",
+   "types": [
+    "ice",
+    "water"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7,
+   "habitat": "coastal"
+  },
+  {
+   "species": "snover",
+   "types": [
+    "grass",
+    "ice"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "sneasel",
+   "types": [
+    "dark",
+    "ice"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "delibird",
+   "types": [
+    "ice",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "smoochum",
+   "types": [
+    "ice",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-20",
+   "weight": 3
+  },
+  {
+   "species": "vanillite",
+   "types": [
+    "ice"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "cubchoo",
+   "types": [
+    "ice"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "bergmite",
+   "types": [
+    "ice"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "cryogonal",
+   "types": [
+    "ice"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5,
+   "time": "night"
+  },
+  {
+   "species": "snom",
+   "types": [
+    "ice",
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "eiscue",
+   "types": [
+    "ice"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3,
+   "habitat": "coastal"
+  },
+  {
+   "species": "cetoddle",
+   "types": [
+    "ice"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "frigibax",
+   "types": [
+    "dragon",
+    "ice"
+   ],
+   "bucket": "ultra-rare",
+   "level": "20-35",
+   "weight": 0.5,
+   "habitat": "cave"
+  },
+  {
+   "species": "jynx",
+   "types": [
+    "ice",
+    "psychic"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "glaceon",
+   "types": [
+    "ice"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3
+  },
+  {
+   "species": "sealeo",
+   "types": [
+    "ice",
+    "water"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5,
+   "habitat": "coastal"
+  },
+  {
+   "species": "machop",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9
+  },
+  {
+   "species": "mankey",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9
+  },
+  {
+   "species": "tyrogue",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "10-20",
+   "weight": 4
+  },
+  {
+   "species": "makuhita",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "meditite",
+   "types": [
+    "fighting",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 5
+  },
+  {
+   "species": "riolu",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "rare",
+   "level": "15-30",
+   "weight": 1.5
+  },
+  {
+   "species": "timburr",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "throh",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "sawk",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "mienfoo",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "pancham",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "hawlucha",
+   "types": [
+    "fighting",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "crabrawler",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6,
+   "habitat": "coastal"
+  },
+  {
+   "species": "croagunk",
+   "types": [
+    "poison",
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "hitmonlee",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "ultra-rare",
+   "level": "30-45",
+   "weight": 0.5
+  },
+  {
+   "species": "hitmonchan",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "ultra-rare",
+   "level": "30-45",
+   "weight": 0.5
+  },
+  {
+   "species": "falinks",
+   "types": [
+    "fighting"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1
+  },
+  {
+   "species": "annihilape",
+   "types": [
+    "fighting",
+    "ghost"
+   ],
+   "bucket": "ultra-rare",
+   "level": "35-50",
+   "weight": 0.2,
+   "time": "night"
+  },
+  {
+   "species": "ekans",
+   "types": [
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "grimer",
+   "types": [
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9,
+   "time": "night"
+  },
+  {
+   "species": "koffing",
+   "types": [
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "zubat",
+   "types": [
+    "poison",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "time": "night"
+  },
+  {
+   "species": "venonat",
+   "types": [
+    "bug",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8,
+   "time": "night"
+  },
+  {
+   "species": "gulpin",
+   "types": [
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "seviper",
+   "types": [
+    "poison"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "stunky",
+   "types": [
+    "poison",
+    "dark"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5,
+   "time": "night"
+  },
+  {
+   "species": "trubbish",
+   "types": [
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "skrelp",
+   "types": [
+    "poison",
+    "water"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "mareanie",
+   "types": [
+    "poison",
+    "water"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "habitat": "coastal"
+  },
+  {
+   "species": "foongus",
+   "types": [
+    "grass",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "paras",
+   "types": [
+    "bug",
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "shroodle",
+   "types": [
+    "poison",
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "glimmet",
+   "types": [
+    "rock",
+    "poison"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5,
+   "habitat": "cave"
+  },
+  {
+   "species": "toxel",
+   "types": [
+    "electric",
+    "poison"
+   ],
+   "bucket": "rare",
+   "level": "10-20",
+   "weight": 1
+  },
+  {
+   "species": "qwilfish",
+   "types": [
+    "water",
+    "poison"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "nidoking",
+   "types": [
+    "poison",
+    "ground"
+   ],
+   "bucket": "ultra-rare",
+   "level": "35-50",
+   "weight": 0.3
+  },
+  {
+   "species": "sandshrew",
+   "types": [
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9
+  },
+  {
+   "species": "diglett",
+   "types": [
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "cubone",
+   "types": [
+    "ground"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "phanpy",
+   "types": [
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "trapinch",
+   "types": [
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "hippopotas",
+   "types": [
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "15-30",
+   "weight": 7
+  },
+  {
+   "species": "gible",
+   "types": [
+    "dragon",
+    "ground"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1
+  },
+  {
+   "species": "sandile",
+   "types": [
+    "ground",
+    "dark"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "drilbur",
+   "types": [
+    "ground"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5,
+   "habitat": "cave"
+  },
+  {
+   "species": "baltoy",
+   "types": [
+    "ground",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "cacnea",
+   "types": [
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "maractus",
+   "types": [
+    "grass"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3
+  },
+  {
+   "species": "silicobra",
+   "types": [
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "larvitar",
+   "types": [
+    "rock",
+    "ground"
+   ],
+   "bucket": "rare",
+   "level": "15-30",
+   "weight": 1
+  },
+  {
+   "species": "rhyhorn",
+   "types": [
+    "ground",
+    "rock"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "mudbray",
+   "types": [
+    "ground"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "helioptile",
+   "types": [
+    "electric",
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 3,
+   "biomes": [
+    "ground"
+   ]
+  },
+  {
+   "species": "orthworm",
+   "types": [
+    "steel"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "garchomp",
+   "types": [
+    "dragon",
+    "ground"
+   ],
+   "bucket": "ultra-rare",
+   "level": "45-55",
+   "weight": 0.1
+  },
+  {
+   "species": "spearow",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "hoothoot",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "time": "night"
+  },
+  {
+   "species": "taillow",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "starly",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 9
+  },
+  {
+   "species": "pidove",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "fletchling",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "rookidee",
+   "types": [
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "swablu",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "murkrow",
+   "types": [
+    "dark",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "skarmory",
+   "types": [
+    "steel",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "noibat",
+   "types": [
+    "flying",
+    "dragon"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "habitat": "cave"
+  },
+  {
+   "species": "rufflet",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "vullaby",
+   "types": [
+    "dark",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "tropius",
+   "types": [
+    "grass",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1
+  },
+  {
+   "species": "aerodactyl",
+   "types": [
+    "rock",
+    "flying"
+   ],
+   "bucket": "ultra-rare",
+   "level": "35-50",
+   "weight": 0.3
+  },
+  {
+   "species": "squawkabilly",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "flamigo",
+   "types": [
+    "flying",
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "bombirdier",
+   "types": [
+    "flying",
+    "dark"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "archen",
+   "types": [
+    "rock",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1
+  },
+  {
+   "species": "abra",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5
+  },
+  {
+   "species": "drowzee",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8,
+   "time": "night"
+  },
+  {
+   "species": "natu",
+   "types": [
+    "psychic",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "ralts",
+   "types": [
+    "psychic",
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "spoink",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "chimecho",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "bronzor",
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "munna",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6,
+   "time": "night"
+  },
+  {
+   "species": "woobat",
+   "types": [
+    "psychic",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6,
+   "habitat": "cave"
+  },
+  {
+   "species": "sigilyph",
+   "types": [
+    "psychic",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "gothita",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "solosis",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "espurr",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "elgyem",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "time": "night"
+  },
+  {
+   "species": "inkay",
+   "types": [
+    "dark",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "time": "night"
+  },
+  {
+   "species": "hatenna",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "girafarig",
+   "types": [
+    "normal",
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "espeon",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3,
+   "time": "day"
+  },
+  {
+   "species": "beldum",
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "bucket": "ultra-rare",
+   "level": "20-35",
+   "weight": 0.5
+  },
+  {
+   "species": "flittle",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 6
+  },
+  {
+   "species": "caterpie",
+   "types": [
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 10
+  },
+  {
+   "species": "weedle",
+   "types": [
+    "bug",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 10
+  },
+  {
+   "species": "wurmple",
+   "types": [
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "3-15",
+   "weight": 9
+  },
+  {
+   "species": "ledyba",
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "time": "morning"
+  },
+  {
+   "species": "spinarak",
+   "types": [
+    "bug",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "time": "night"
+  },
+  {
+   "species": "scyther",
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "pinsir",
+   "types": [
+    "bug"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "heracross",
+   "types": [
+    "bug",
+    "fighting"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "yanma",
+   "types": [
+    "bug",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "surskit",
+   "types": [
+    "bug",
+    "water"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 6,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "nincada",
+   "types": [
+    "bug",
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 6
+  },
+  {
+   "species": "venipede",
+   "types": [
+    "bug",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "sewaddle",
+   "types": [
+    "bug",
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "karrablast",
+   "types": [
+    "bug"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "shelmet",
+   "types": [
+    "bug"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "grubbin",
+   "types": [
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "cutiefly",
+   "types": [
+    "bug",
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "dewpider",
+   "types": [
+    "water",
+    "bug"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "nymble",
+   "types": [
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "tarountula",
+   "types": [
+    "bug"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7,
+   "time": "night"
+  },
+  {
+   "species": "volbeat",
+   "types": [
+    "bug"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "illumise",
+   "types": [
+    "bug"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "geodude",
+   "types": [
+    "rock",
+    "ground"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 10
+  },
+  {
+   "species": "onix",
+   "types": [
+    "rock",
+    "ground"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "nosepass",
+   "types": [
+    "rock"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "roggenrola",
+   "types": [
+    "rock"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9,
+   "habitat": "cave"
+  },
+  {
+   "species": "dwebble",
+   "types": [
+    "bug",
+    "rock"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "sudowoodo",
+   "types": [
+    "rock"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "bonsly",
+   "types": [
+    "rock"
+   ],
+   "bucket": "uncommon",
+   "level": "10-20",
+   "weight": 3
+  },
+  {
+   "species": "rockruff",
+   "types": [
+    "rock"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "minior",
+   "types": [
+    "rock",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1
+  },
+  {
+   "species": "carbink",
+   "types": [
+    "rock",
+    "fairy"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1,
+   "habitat": "cave"
+  },
+  {
+   "species": "nacli",
+   "types": [
+    "rock"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 8
+  },
+  {
+   "species": "rolycoly",
+   "types": [
+    "rock"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "lunatone",
+   "types": [
+    "rock",
+    "psychic"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1,
+   "time": "night"
+  },
+  {
+   "species": "solrock",
+   "types": [
+    "rock",
+    "psychic"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1,
+   "time": "day"
+  },
+  {
+   "species": "shuckle",
+   "types": [
+    "bug",
+    "rock"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "habitat": "cave"
+  },
+  {
+   "species": "omanyte",
+   "types": [
+    "rock",
+    "water"
+   ],
+   "bucket": "ultra-rare",
+   "level": "20-35",
+   "weight": 0.3,
+   "habitat": "coastal"
+  },
+  {
+   "species": "kabuto",
+   "types": [
+    "rock",
+    "water"
+   ],
+   "bucket": "ultra-rare",
+   "level": "20-35",
+   "weight": 0.3,
+   "habitat": "coastal"
+  },
+  {
+   "species": "tyrunt",
+   "types": [
+    "rock",
+    "dragon"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3
+  },
+  {
+   "species": "amaura",
+   "types": [
+    "rock",
+    "ice"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3
+  },
+  {
+   "species": "gastly",
+   "types": [
+    "ghost",
+    "poison"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 10,
+   "time": "night"
+  },
+  {
+   "species": "misdreavus",
+   "types": [
+    "ghost"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "shuppet",
+   "types": [
+    "ghost"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7,
+   "time": "night"
+  },
+  {
+   "species": "duskull",
+   "types": [
+    "ghost"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7,
+   "time": "night"
+  },
+  {
+   "species": "drifloon",
+   "types": [
+    "ghost",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "litwick",
+   "types": [
+    "ghost",
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "phantump",
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "pumpkaboo",
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6,
+   "time": "night"
+  },
+  {
+   "species": "honedge",
+   "types": [
+    "steel",
+    "ghost"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "sandygast",
+   "types": [
+    "ghost",
+    "ground"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "habitat": "coastal"
+  },
+  {
+   "species": "mimikyu",
+   "types": [
+    "ghost",
+    "fairy"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1,
+   "time": "night"
+  },
+  {
+   "species": "sinistea",
+   "types": [
+    "ghost"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3
+  },
+  {
+   "species": "dreepy",
+   "types": [
+    "dragon",
+    "ghost"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.4,
+   "time": "night"
+  },
+  {
+   "species": "greavard",
+   "types": [
+    "ghost"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "sableye",
+   "types": [
+    "dark",
+    "ghost"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5,
+   "habitat": "cave"
+  },
+  {
+   "species": "spiritomb",
+   "types": [
+    "ghost",
+    "dark"
+   ],
+   "bucket": "ultra-rare",
+   "level": "30-45",
+   "weight": 0.2,
+   "time": "night"
+  },
+  {
+   "species": "yamask",
+   "types": [
+    "ghost"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "time": "night"
+  },
+  {
+   "species": "golett",
+   "types": [
+    "ground",
+    "ghost"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1
+  },
+  {
+   "species": "dratini",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "15-30",
+   "weight": 2
+  },
+  {
+   "species": "bagon",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "15-30",
+   "weight": 1.5
+  },
+  {
+   "species": "gible",
+   "types": [
+    "dragon",
+    "ground"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5,
+   "habitat": "cave"
+  },
+  {
+   "species": "axew",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "deino",
+   "types": [
+    "dark",
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1
+  },
+  {
+   "species": "goomy",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "weather": "rain"
+  },
+  {
+   "species": "jangmoo",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1
+  },
+  {
+   "species": "swablu",
+   "types": [
+    "normal",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "druddigon",
+   "types": [
+    "dragon"
+   ],
+   "bucket": "rare",
+   "level": "30-45",
+   "weight": 1,
+   "habitat": "cave"
+  },
+  {
+   "species": "noibat",
+   "types": [
+    "flying",
+    "dragon"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "applin",
+   "types": [
+    "grass",
+    "dragon"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "dreepy",
+   "types": [
+    "dragon",
+    "ghost"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.4
+  },
+  {
+   "species": "cyclizar",
+   "types": [
+    "dragon",
+    "normal"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "tatsugiri",
+   "types": [
+    "dragon",
+    "water"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "trapinch",
+   "types": [
+    "ground"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "biomes": [
+    "dragon"
+   ]
+  },
+  {
+   "species": "altaria",
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "bucket": "rare",
+   "level": "30-45",
+   "weight": 1
+  },
+  {
+   "species": "dragonite",
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "bucket": "ultra-rare",
+   "level": "50-60",
+   "weight": 0.05
+  },
+  {
+   "species": "salamence",
+   "types": [
+    "dragon",
+    "flying"
+   ],
+   "bucket": "ultra-rare",
+   "level": "50-60",
+   "weight": 0.05
+  },
+  {
+   "species": "poochyena",
+   "types": [
+    "dark"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 10,
+   "time": "night"
+  },
+  {
+   "species": "murkrow",
+   "types": [
+    "dark",
+    "flying"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7,
+   "time": "night"
+  },
+  {
+   "species": "sneasel",
+   "types": [
+    "dark",
+    "ice"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "houndour",
+   "types": [
+    "dark",
+    "fire"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "absol",
+   "types": [
+    "dark"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "purrloin",
+   "types": [
+    "dark"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "scraggy",
+   "types": [
+    "dark",
+    "fighting"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "zorua",
+   "types": [
+    "dark"
+   ],
+   "bucket": "rare",
+   "level": "15-30",
+   "weight": 1.5,
+   "time": "night"
+  },
+  {
+   "species": "pawniard",
+   "types": [
+    "dark",
+    "steel"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "nickit",
+   "types": [
+    "dark"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8,
+   "time": "night"
+  },
+  {
+   "species": "impidimp",
+   "types": [
+    "dark",
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4,
+   "time": "night"
+  },
+  {
+   "species": "maschiff",
+   "types": [
+    "dark"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "umbreon",
+   "types": [
+    "dark"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3,
+   "time": "night"
+  },
+  {
+   "species": "sableye",
+   "types": [
+    "dark",
+    "ghost"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5,
+   "habitat": "cave"
+  },
+  {
+   "species": "carvanha",
+   "types": [
+    "water",
+    "dark"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 3,
+   "habitat": "freshwater"
+  },
+  {
+   "species": "cacturne",
+   "types": [
+    "grass",
+    "dark"
+   ],
+   "bucket": "uncommon",
+   "level": "25-40",
+   "weight": 3,
+   "time": "night"
+  },
+  {
+   "species": "nuzleaf",
+   "types": [
+    "grass",
+    "dark"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6
+  },
+  {
+   "species": "zigzagoon",
+   "types": [
+    "normal"
+   ],
+   "bucket": "common",
+   "level": "5-15",
+   "weight": 4,
+   "biomes": [
+    "dark"
+   ],
+   "time": "night"
+  },
+  {
+   "species": "magnemite",
+   "types": [
+    "electric",
+    "steel"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9
+  },
+  {
+   "species": "beldum",
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1
+  },
+  {
+   "species": "aron",
+   "types": [
+    "steel",
+    "rock"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9,
+   "habitat": "cave"
+  },
+  {
+   "species": "bronzor",
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "bucket": "common",
+   "level": "15-30",
+   "weight": 7
+  },
+  {
+   "species": "mawile",
+   "types": [
+    "steel",
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "skarmory",
+   "types": [
+    "steel",
+    "flying"
+   ],
+   "bucket": "uncommon",
+   "level": "25-40",
+   "weight": 3
+  },
+  {
+   "species": "klink",
+   "types": [
+    "steel"
+   ],
+   "bucket": "common",
+   "level": "15-30",
+   "weight": 7
+  },
+  {
+   "species": "ferroseed",
+   "types": [
+    "grass",
+    "steel"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "pawniard",
+   "types": [
+    "dark",
+    "steel"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "honedge",
+   "types": [
+    "steel",
+    "ghost"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 3
+  },
+  {
+   "species": "durant",
+   "types": [
+    "bug",
+    "steel"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "cufant",
+   "types": [
+    "steel"
+   ],
+   "bucket": "uncommon",
+   "level": "20-35",
+   "weight": 4
+  },
+  {
+   "species": "tinkatink",
+   "types": [
+    "fairy",
+    "steel"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "varoom",
+   "types": [
+    "steel",
+    "poison"
+   ],
+   "bucket": "uncommon",
+   "level": "15-30",
+   "weight": 4
+  },
+  {
+   "species": "orthworm",
+   "types": [
+    "steel"
+   ],
+   "bucket": "rare",
+   "level": "25-40",
+   "weight": 1.5
+  },
+  {
+   "species": "steelix",
+   "types": [
+    "steel",
+    "ground"
+   ],
+   "bucket": "ultra-rare",
+   "level": "35-50",
+   "weight": 0.3,
+   "habitat": "cave"
+  },
+  {
+   "species": "scizor",
+   "types": [
+    "bug",
+    "steel"
+   ],
+   "bucket": "ultra-rare",
+   "level": "35-50",
+   "weight": 0.3
+  },
+  {
+   "species": "metagross",
+   "types": [
+    "steel",
+    "psychic"
+   ],
+   "bucket": "ultra-rare",
+   "level": "50-60",
+   "weight": 0.05
+  },
+  {
+   "species": "clefairy",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 5,
+   "time": "night"
+  },
+  {
+   "species": "jigglypuff",
+   "types": [
+    "normal",
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 8
+  },
+  {
+   "species": "snubbull",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 7
+  },
+  {
+   "species": "togepi",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "rare",
+   "level": "5-15",
+   "weight": 1.5
+  },
+  {
+   "species": "azurill",
+   "types": [
+    "normal",
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "5-15",
+   "weight": 6
+  },
+  {
+   "species": "flabebe",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 9,
+   "time": "day"
+  },
+  {
+   "species": "spritzee",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "swirlix",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "comfey",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "rare",
+   "level": "20-35",
+   "weight": 1.5
+  },
+  {
+   "species": "milcery",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 4
+  },
+  {
+   "species": "hatenna",
+   "types": [
+    "psychic"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 3,
+   "biomes": [
+    "fairy"
+   ]
+  },
+  {
+   "species": "fidough",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 7
+  },
+  {
+   "species": "tinkatink",
+   "types": [
+    "fairy",
+    "steel"
+   ],
+   "bucket": "uncommon",
+   "level": "10-25",
+   "weight": 3
+  },
+  {
+   "species": "cleffa",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "uncommon",
+   "level": "5-15",
+   "weight": 3,
+   "time": "night"
+  },
+  {
+   "species": "sylveon",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "ultra-rare",
+   "level": "25-40",
+   "weight": 0.3
+  },
+  {
+   "species": "morelull",
+   "types": [
+    "grass",
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "10-25",
+   "weight": 6,
+   "time": "night"
+  },
+  {
+   "species": "cutiefly",
+   "types": [
+    "bug",
+    "fairy"
+   ],
+   "bucket": "common",
+   "level": "5-20",
+   "weight": 6
+  },
+  {
+   "species": "xerneas",
+   "types": [
+    "fairy"
+   ],
+   "bucket": "ultra-rare",
+   "level": "70-70",
+   "weight": 0.01,
+   "legendary": true
+  }
+ ]
+}

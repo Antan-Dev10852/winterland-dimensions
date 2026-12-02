@@ -1,0 +1,4142 @@
+{
+  "biomes": {
+    "normal": {
+      "terrain": {
+        "heightOffset": 2,
+        "upScale": 0.35,
+        "downScale": 0.25,
+        "elevationVariation": 9.6,
+        "ruggedness": 0.075,
+        "variationScale": 400,
+        "maxWaterDepth": 6,
+        "lakeChance": 0.04
+      },
+      "temperature": 0.8,
+      "downfall": 0.5,
+      "hasPrecipitation": true,
+      "grassColor": "#86B060",
+      "foliageColor": "#77AB2F",
+      "waterColor": "#3F76E4",
+      "waterFogColor": "#8FC3F0",
+      "skyColor": "#78A7FF",
+      "fogColor": "#C0D8FF",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.957,
+          0.91,
+          0.627
+        ],
+        "scale": 0.7
+      },
+      "particleProbability": 0.004,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:entity.bee.pollinate",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": [
+          "minecraft:gravel"
+        ],
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": 0.55,
+            "max": 0.7,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": 0.7,
+            "max": 9,
+            "blocks": [
+              "minecraft:podzol"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 20,
+            "maxY": 32,
+            "noiseMin": 0.1,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:granite"
+            ]
+          },
+          {
+            "minY": 40,
+            "maxY": 50,
+            "noiseMin": 0.6,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:coal_ore"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:prairie_shrubs",
+        "biomeswevegone:prairie_grass",
+        "biomeswevegone:california_poppy",
+        "biomeswevegone:white_puffball",
+        "mysticsbiomes:flower_wildflower",
+        "mysticsbiomes:flower_aster",
+        "mysticsbiomes:patch_grass_light",
+        "mysticsbiomes:patch_strawberry_bush",
+        "mysticsbiomes:peach_tree_checked"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:pink_petals"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "blocks": [
+            "minecraft:oak_log"
+          ],
+          "tries": 2,
+          "spread": 3,
+          "rarity": 10,
+          "onBlocks": [
+            "minecraft:grass_block"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:mossy_cobblestone"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 12
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:tall_grass"
+          ],
+          "tries": 32,
+          "spread": 7,
+          "rarity": 1,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:cornflower",
+            "minecraft:poppy"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:sunflower"
+          ],
+          "tries": 14,
+          "spread": 7,
+          "rarity": 6,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:pumpkin"
+          ],
+          "tries": 4,
+          "spread": 4,
+          "rarity": 24,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:grass_block",
+            "biomeswevegone:lush_grass_block"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:dandelion"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.0,
+        "nightFogDensity": 0.09,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.973,
+            0.941,
+            0.439
+          ],
+          "scale": 0.6
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 192.0,
+        "grassVariation": "#B8C860",
+        "foliageVariation": "#A8B048",
+        "variationStrength": 0.4,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:horse",
+          "weight": 4,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:donkey",
+          "weight": 1,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:rabbit",
+          "weight": 5,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    },
+    "fire": {
+      "terrain": {
+        "heightOffset": 22,
+        "upScale": 1.4,
+        "downScale": 0.4,
+        "elevationVariation": 16.8,
+        "ruggedness": 0.15,
+        "variationScale": 220,
+        "terraceStep": 10,
+        "terraceStrength": 0.18,
+        "maxWaterDepth": 0,
+        "lakeChance": 0.0
+      },
+      "temperature": 2.0,
+      "downfall": 0.0,
+      "hasPrecipitation": false,
+      "grassColor": "#7A3B1E",
+      "foliageColor": "#B4501E",
+      "waterColor": "#B8602A",
+      "waterFogColor": "#4A1E0A",
+      "skyColor": "#E08A4A",
+      "fogColor": "#5A2A1E",
+      "particle": {
+        "type": "minecraft:crimson_spore"
+      },
+      "particleProbability": 0.012,
+      "ambientLoop": "minecraft:ambient.basalt_deltas.loop",
+      "additionsSound": "minecraft:ambient.basalt_deltas.additions",
+      "moodSound": "minecraft:ambient.basalt_deltas.mood",
+      "surface": {
+        "top": [
+          "minecraft:blackstone"
+        ],
+        "under": [
+          "minecraft:netherrack"
+        ],
+        "underwater": [
+          "minecraft:blackstone"
+        ],
+        "underwaterPatch": null,
+        "steep": [
+          "minecraft:basalt"
+        ],
+        "peak": [
+          "minecraft:basalt"
+        ],
+        "peakY": 190,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.6,
+            "blocks": [
+              "biomeswevegone:black_sand",
+              "minecraft:blackstone"
+            ]
+          },
+          {
+            "min": 0.25,
+            "max": 0.6,
+            "blocks": [
+              "minecraft:basalt"
+            ]
+          },
+          {
+            "min": 0.6,
+            "max": 9,
+            "blocks": [
+              "minecraft:smooth_basalt"
+            ]
+          }
+        ],
+        "shore": [
+          "minecraft:blackstone"
+        ],
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": -20,
+            "maxY": -12,
+            "noiseMin": -0.4,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:blackstone"
+            ]
+          },
+          {
+            "minY": 10,
+            "maxY": 16,
+            "noiseMin": 0.1,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:basalt"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:firecracker_shrubs",
+        "biomeswevegone:firecracker_bush",
+        "mysticsbiomes:desert_shrub_checked",
+        "mysticsbiomes:patch_desert_grass",
+        "mysticsbiomes:patch_saguaro_cactus",
+        "mysticsbiomes:flower_desert_lily"
+      ],
+      "vegetationDensity": 0.5,
+      "decorations": [
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:blackstone"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 4
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:basalt"
+          ],
+          "tries": 4,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 6
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:campfire"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 18,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:blackstone",
+            "minecraft:basalt",
+            "minecraft:magma_block",
+            "minecraft:netherrack"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:dead_bush"
+          ],
+          "tries": 6,
+          "spread": 5,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.15,
+        "nightFogDensity": 0.21,
+        "nightParticle": {
+          "type": "minecraft:small_flame"
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 240.0,
+        "grassVariation": "#5A2A10",
+        "foliageVariation": "#8A3A10",
+        "variationStrength": 0.4,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:armadillo",
+          "weight": 3,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:goat",
+          "weight": 2,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    },
+    "water": {
+      "terrain": {
+        "heightOffset": 2,
+        "upScale": 0.45,
+        "downScale": 0.6,
+        "elevationVariation": 6.0,
+        "ruggedness": 0.05,
+        "variationScale": 180,
+        "maxWaterDepth": 6,
+        "lakeChance": 0.32
+      },
+      "temperature": 0.8,
+      "downfall": 1.0,
+      "hasPrecipitation": true,
+      "grassColor": "#3FC4A8",
+      "foliageColor": "#1E7F7A",
+      "waterColor": "#2AD0D8",
+      "waterFogColor": "#0E5A6A",
+      "skyColor": "#9FD3FF",
+      "fogColor": "#B4EEE6",
+      "particle": {
+        "type": "minecraft:falling_water"
+      },
+      "particleProbability": 0.006,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:block.water.ambient",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": [
+          "minecraft:clay"
+        ],
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -0.15,
+            "max": 0.35,
+            "blocks": [
+              "minecraft:mud"
+            ]
+          },
+          {
+            "min": 0.75,
+            "max": 9,
+            "blocks": [
+              "minecraft:clay"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 20,
+            "maxY": 30,
+            "noiseMin": 0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:clay"
+            ]
+          },
+          {
+            "minY": -10,
+            "maxY": -4,
+            "noiseMin": 0.5,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:prismarine"
+            ]
+          },
+          {
+            "minY": 40,
+            "maxY": 48,
+            "noiseMin": 0.3,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:sand"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:sparse_bwg_birch_trees",
+        "biomeswevegone:cattails",
+        "biomeswevegone:leather_flowers",
+        "biomeswevegone:extra_cattails",
+        "mysticsbiomes:patch_sea_oats",
+        "mysticsbiomes:patch_beach_grass",
+        "mysticsbiomes:flower_sea_thrift"
+      ],
+      "vegetationDensity": 0.8,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:lily_pad"
+          ],
+          "tries": 16,
+          "spread": 6,
+          "rarity": 2,
+          "onBlocks": [
+            "minecraft:water"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:sugar_cane"
+          ],
+          "tries": 16,
+          "spread": 4,
+          "rarity": 2,
+          "onBlocks": [
+            "minecraft:sand",
+            "minecraft:grass_block",
+            "minecraft:mud",
+            "mysticsbiomes:lush_sand"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:blue_orchid"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:mangrove_propagule"
+          ],
+          "tries": 4,
+          "spread": 4,
+          "rarity": 5,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:mud",
+            "minecraft:clay"
+          ]
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.072,
+        "nightFogDensity": 0.21,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.502,
+            0.878,
+            1.0
+          ],
+          "scale": 0.5
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 180.0,
+        "grassVariation": "#2AA8B8",
+        "foliageVariation": "#30A890",
+        "variationStrength": 0.3,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:frog",
+          "weight": 8,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "category": "water_ambient",
+          "type": "minecraft:tropical_fish",
+          "weight": 15,
+          "minCount": 4,
+          "maxCount": 8
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:turtle",
+          "weight": 5,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "category": "water_ambient",
+          "type": "minecraft:salmon",
+          "weight": 10,
+          "minCount": 3,
+          "maxCount": 5
+        },
+        {
+          "category": "water_ambient",
+          "type": "minecraft:cod",
+          "weight": 8,
+          "minCount": 3,
+          "maxCount": 5
+        },
+        {
+          "category": "water_creature",
+          "type": "minecraft:dolphin",
+          "weight": 2,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    },
+    "electric": {
+      "terrain": {
+        "heightOffset": 10,
+        "upScale": 0.6,
+        "downScale": 0.3,
+        "elevationVariation": 12.0,
+        "ruggedness": 0.125,
+        "variationScale": 240,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.8,
+      "downfall": 0.9,
+      "hasPrecipitation": true,
+      "grassColor": "#E8D040",
+      "foliageColor": "#D8C030",
+      "waterColor": "#F7D02C",
+      "waterFogColor": "#5A4A08",
+      "skyColor": "#6E7688",
+      "fogColor": "#B8E0FF",
+      "particle": {
+        "type": "minecraft:electric_spark"
+      },
+      "particleProbability": 0.012,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:ambient.basalt_deltas.additions",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:coarse_dirt"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": null,
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -0.2,
+            "max": 0.15,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.55,
+            "blocks": [
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "min": 0.55,
+            "max": 0.8,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "min": 0.8,
+            "max": 9,
+            "blocks": [
+              "minecraft:yellow_terracotta"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 0,
+            "maxY": 8,
+            "noiseMin": 0.75,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:copper_ore"
+            ]
+          },
+          {
+            "minY": -30,
+            "maxY": -10,
+            "noiseMin": -0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "minY": -20,
+            "maxY": -12,
+            "noiseMin": 0.75,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:redstone_ore"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:shrub",
+        "biomeswevegone:horseweed",
+        "biomeswevegone:sparse_fluorescent_cattails",
+        "mysticsbiomes:patch_tall_desert_grass",
+        "mysticsbiomes:desert_shrub_checked"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:dead_bush"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "blocks": [
+            "minecraft:lightning_rod"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 40,
+          "onBlocks": [
+            "minecraft:coarse_dirt",
+            "minecraft:stone"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:tall_grass"
+          ],
+          "tries": 24,
+          "spread": 7,
+          "rarity": 2,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:weathered_copper"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 10,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:tinted_glass"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 20,
+          "minHeight": 1,
+          "maxHeight": 2
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:short_grass"
+          ],
+          "tries": 20,
+          "spread": 6,
+          "rarity": 2,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.09,
+        "nightFogDensity": 0.18,
+        "nightParticle": {
+          "type": "minecraft:electric_spark"
+        },
+        "nightParticleCount": 3,
+        "cloudHeight": 120.0,
+        "grassVariation": "#F4E468",
+        "foliageVariation": "#E8D048",
+        "variationStrength": 0.3,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:horse",
+          "weight": 2,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:donkey",
+          "weight": 2,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    },
+    "grass": {
+      "terrain": {
+        "heightOffset": 8,
+        "upScale": 0.9,
+        "downScale": 0.3,
+        "elevationVariation": 10.8,
+        "ruggedness": 0.1,
+        "variationScale": 260,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.95,
+      "downfall": 0.95,
+      "hasPrecipitation": true,
+      "grassColor": "#2E9E2E",
+      "foliageColor": "#1F8A4C",
+      "waterColor": "#7AC74C",
+      "waterFogColor": "#24501A",
+      "skyColor": "#86B8E0",
+      "fogColor": "#A8D8A8",
+      "particle": {
+        "type": "minecraft:spore_blossom_air"
+      },
+      "particleProbability": 0.01,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:entity.parrot.ambient",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "biomeswevegone:lush_grass_block",
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "biomeswevegone:lush_dirt",
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:mud"
+        ],
+        "underwaterPatch": null,
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": [
+          "minecraft:mud"
+        ],
+        "lowY": 65,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.75,
+            "blocks": [
+              "minecraft:mud"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.55,
+            "blocks": [
+              "minecraft:podzol"
+            ]
+          },
+          {
+            "min": 0.55,
+            "max": 0.8,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 30,
+            "maxY": 45,
+            "noiseMin": 0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "minY": 0,
+            "maxY": 12,
+            "noiseMin": 0.4,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:lapis_ore"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:overgrowth_woodlands_trees",
+        "biomeswevegone:rainforest_trees",
+        "biomeswevegone:clover_patch",
+        "biomeswevegone:anemones",
+        "biomeswevegone:fairy_slipper",
+        "mysticsbiomes:patch_grass_dense",
+        "mysticsbiomes:jungle_shrub_checked",
+        "mysticsbiomes:tropical_tree_checked",
+        "mysticsbiomes:large_tropical_tree_checked",
+        "mysticsbiomes:flower_pitcher_plant"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:moss_carpet"
+          ],
+          "tries": 32,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "blocks": [
+            "minecraft:jungle_log"
+          ],
+          "tries": 2,
+          "spread": 3,
+          "rarity": 8
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:melon"
+          ],
+          "tries": 5,
+          "spread": 4,
+          "rarity": 12,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:grass_block",
+            "biomeswevegone:lush_grass_block"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:moss_block"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 6,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:fern"
+          ],
+          "tries": 16,
+          "spread": 6,
+          "rarity": 2,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.06,
+        "nightFogDensity": 0.15,
+        "nightParticle": {
+          "type": "minecraft:glow"
+        },
+        "nightParticleCount": 3,
+        "cloudHeight": 192.0,
+        "grassVariation": "#1E8A20",
+        "foliageVariation": "#2A9A18",
+        "variationStrength": 0.45,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:parrot",
+          "weight": 10,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:ocelot",
+          "weight": 3,
+          "minCount": 1,
+          "maxCount": 1
+        },
+        {
+          "category": "axolotls",
+          "type": "minecraft:axolotl",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 6
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:panda",
+          "weight": 3,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    },
+    "ice": {
+      "terrain": {
+        "heightOffset": 14,
+        "upScale": 1.3,
+        "downScale": 0.4,
+        "elevationVariation": 15.6,
+        "ruggedness": 0.15,
+        "variationScale": 240,
+        "terraceStep": 14,
+        "terraceStrength": 0.18,
+        "maxWaterDepth": 5,
+        "lakeChance": 0.0
+      },
+      "temperature": -0.7,
+      "downfall": 0.6,
+      "hasPrecipitation": true,
+      "grassColor": "#A8D8E8",
+      "foliageColor": "#7FA8A0",
+      "waterColor": "#A8D8F0",
+      "waterFogColor": "#6A98B8",
+      "skyColor": "#C8E0F8",
+      "fogColor": "#E8F4FF",
+      "particle": {
+        "type": "minecraft:snowflake"
+      },
+      "particleProbability": 0.02,
+      "ambientLoop": "winterlanddimensions:ambient.wind",
+      "additionsSound": "minecraft:block.powder_snow.step",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:snow_block"
+        ],
+        "under": [
+          "minecraft:snow_block"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": [
+          "minecraft:blue_ice"
+        ],
+        "steep": [
+          "minecraft:packed_ice"
+        ],
+        "peak": [
+          "minecraft:blue_ice"
+        ],
+        "peakY": 200,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": 0.5,
+            "max": 0.75,
+            "blocks": [
+              "minecraft:packed_ice"
+            ]
+          },
+          {
+            "min": 0.75,
+            "max": 9,
+            "blocks": [
+              "minecraft:blue_ice"
+            ]
+          }
+        ],
+        "shore": [
+          "minecraft:packed_ice"
+        ],
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 20,
+            "maxY": 40,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:packed_ice"
+            ]
+          },
+          {
+            "minY": -10,
+            "maxY": 0,
+            "noiseMin": 0.4,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:blue_ice"
+            ]
+          },
+          {
+            "minY": 50,
+            "maxY": 60,
+            "noiseMin": 0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:snow_block"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:conifer_trees",
+        "biomeswevegone:winter_succulent",
+        "biomeswevegone:winter_rose",
+        "biomeswevegone:winter_cyclamen"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:snow"
+          ],
+          "tries": 48,
+          "spread": 6,
+          "rarity": 1
+        },
+        {
+          "blocks": [
+            "minecraft:powder_snow"
+          ],
+          "tries": 6,
+          "spread": 3,
+          "rarity": 5,
+          "onBlocks": [
+            "minecraft:snow_block"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:packed_ice"
+          ],
+          "tries": 2,
+          "spread": 1,
+          "rarity": 4
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:packed_ice"
+          ],
+          "tries": 3,
+          "spread": 6,
+          "rarity": 4,
+          "minHeight": 3,
+          "maxHeight": 8,
+          "onBlocks": [
+            "minecraft:snow_block",
+            "minecraft:packed_ice",
+            "minecraft:snow"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:blue_ice"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 8,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:snow_block"
+          ],
+          "tries": 2,
+          "spread": 1,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:ice"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 6,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.18,
+        "nightFogDensity": 0.3,
+        "nightParticle": {
+          "type": "minecraft:snowflake"
+        },
+        "nightParticleCount": 5,
+        "cloudHeight": 160.0,
+        "grassVariation": "#E0F0F8",
+        "foliageVariation": "#C8E8F0",
+        "variationStrength": 0.45,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:polar_bear",
+          "weight": 2,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:rabbit",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:fox",
+          "weight": 4,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:wolf",
+          "weight": 3,
+          "minCount": 2,
+          "maxCount": 4
+        }
+      ]
+    },
+    "fighting": {
+      "terrain": {
+        "heightOffset": 26,
+        "upScale": 1.7,
+        "downScale": 0.35,
+        "elevationVariation": 19.2,
+        "ruggedness": 0.175,
+        "variationScale": 220,
+        "terraceStep": 12,
+        "terraceStrength": 0.21,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.6,
+      "downfall": 0.4,
+      "hasPrecipitation": true,
+      "grassColor": "#E0903A",
+      "foliageColor": "#D87A30",
+      "waterColor": "#E07A28",
+      "waterFogColor": "#5A2A0A",
+      "skyColor": "#78A7FF",
+      "fogColor": "#B0B0B0",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.784,
+          0.627,
+          0.439
+        ],
+        "scale": 1.0
+      },
+      "particleProbability": 0.003,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:entity.goat.ambient",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "biomeswevegone:rocky_stone",
+          "minecraft:stone"
+        ],
+        "under": [
+          "minecraft:stone"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": null,
+        "steep": [
+          "minecraft:andesite"
+        ],
+        "peak": [
+          "minecraft:snow_block"
+        ],
+        "peakY": 230,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.55,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": -0.2,
+            "max": 0.2,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.55,
+            "blocks": [
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "min": 0.55,
+            "max": 9,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 40,
+            "maxY": 60,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:granite"
+            ]
+          },
+          {
+            "minY": -10,
+            "maxY": 10,
+            "noiseMin": 0.1,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:shrub",
+        "biomeswevegone:crag_bamboo",
+        "mysticsbiomes:patch_fern",
+        "mysticsbiomes:maple_tree_checked",
+        "mysticsbiomes:jungle_shrub_checked"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "mysticsbiomes:maple_leaf_litter",
+            "minecraft:dead_bush"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "blocks": [
+            "minecraft:cobblestone"
+          ],
+          "tries": 4,
+          "spread": 3,
+          "rarity": 4,
+          "onBlocks": [
+            "minecraft:stone",
+            "biomeswevegone:rocky_stone"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:andesite"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "mysticsbiomes:orange_maple_leaf_pile",
+            "mysticsbiomes:maple_leaf_pile"
+          ],
+          "tries": 10,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:spruce_log"
+          ],
+          "tries": 2,
+          "spread": 5,
+          "rarity": 6,
+          "minHeight": 1,
+          "maxHeight": 2,
+          "onBlocks": [
+            "minecraft:grass_block",
+            "biomeswevegone:lush_grass_block",
+            "minecraft:coarse_dirt",
+            "minecraft:podzol"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:fern"
+          ],
+          "tries": 10,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.0,
+        "nightFogDensity": 0.09,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.85,
+            0.55,
+            0.25
+          ],
+          "scale": 0.8
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 220.0,
+        "grassVariation": "#C88A30",
+        "foliageVariation": "#D06820",
+        "variationStrength": 0.5,
+        "variationScale": 0.008
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:goat",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:wolf",
+          "weight": 4,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:sheep",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 4
+        }
+      ]
+    },
+    "poison": {
+      "terrain": {
+        "heightOffset": 3,
+        "upScale": 0.45,
+        "downScale": 0.35,
+        "elevationVariation": 3.6,
+        "ruggedness": 0.05,
+        "variationScale": 80,
+        "maxWaterDepth": 2,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.85,
+      "downfall": 0.95,
+      "hasPrecipitation": true,
+      "grassColor": "#B8D030",
+      "foliageColor": "#6A2A8A",
+      "waterColor": "#6A3A7A",
+      "waterFogColor": "#2A1438",
+      "skyColor": "#8A9A86",
+      "fogColor": "#3E2E4A",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.604,
+          0.251,
+          0.784
+        ],
+        "scale": 1.2
+      },
+      "particleProbability": 0.01,
+      "ambientLoop": "minecraft:ambient.nether_wastes.loop",
+      "additionsSound": "minecraft:ambient.nether_wastes.additions",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:mud"
+        ],
+        "under": [
+          "minecraft:mud"
+        ],
+        "underwater": [
+          "minecraft:clay"
+        ],
+        "underwaterPatch": [
+          "minecraft:mud"
+        ],
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.6,
+            "blocks": [
+              "biomeswevegone:peat",
+              "minecraft:mud"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.6,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": 0.6,
+            "max": 9,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          }
+        ],
+        "shore": [
+          "minecraft:mud"
+        ],
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 30,
+            "maxY": 55,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:clay"
+            ]
+          },
+          {
+            "minY": 10,
+            "maxY": 25,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:packed_mud"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:spirit_trees",
+        "biomeswevegone:fluorescent_cattails",
+        "biomeswevegone:huge_mushrooms",
+        "biomeswevegone:white_puffball",
+        "mysticsbiomes:flower_pitcher_plant",
+        "mysticsbiomes:patch_large_fern"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:brown_mushroom"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "blocks": [
+            "minecraft:red_mushroom"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:moss_carpet"
+          ],
+          "tries": 16,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:mud",
+            "minecraft:grass_block"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:lily_pad"
+          ],
+          "tries": 16,
+          "spread": 6,
+          "rarity": 2,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:water"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:pitcher_plant"
+          ],
+          "tries": 6,
+          "spread": 5,
+          "rarity": 5,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:mud",
+            "minecraft:grass_block",
+            "minecraft:moss_block"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:slime_block"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 24,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:sugar_cane"
+          ],
+          "tries": 10,
+          "spread": 4,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:mud",
+            "minecraft:grass_block",
+            "minecraft:sand"
+          ]
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.2,
+        "nightFogDensity": 0.3,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.627,
+            0.314,
+            0.816
+          ],
+          "scale": 1.0
+        },
+        "nightParticleCount": 3,
+        "cloudHeight": 150.0,
+        "grassVariation": "#7A9A20",
+        "foliageVariation": "#6A7A28",
+        "variationStrength": 0.45,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:frog",
+          "weight": 10,
+          "minCount": 2,
+          "maxCount": 5
+        },
+        {
+          "category": "water_creature",
+          "type": "minecraft:squid",
+          "weight": 4,
+          "minCount": 1,
+          "maxCount": 3
+        },
+        {
+          "category": "underground_water_creature",
+          "type": "minecraft:glow_squid",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 4
+        }
+      ]
+    },
+    "ground": {
+      "terrain": {
+        "heightOffset": 10,
+        "upScale": 0.9,
+        "downScale": 0.3,
+        "elevationVariation": 14.4,
+        "ruggedness": 0.125,
+        "variationScale": 260,
+        "terraceStep": 7,
+        "terraceStrength": 0.45,
+        "maxWaterDepth": 0,
+        "lakeChance": 0.0
+      },
+      "temperature": 2.0,
+      "downfall": 0.0,
+      "hasPrecipitation": false,
+      "grassColor": "#B89A5A",
+      "foliageColor": "#8A7A50",
+      "waterColor": "#5AC0B0",
+      "waterFogColor": "#C8B48A",
+      "skyColor": "#F0E0A0",
+      "fogColor": "#E0CFA0",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.847,
+          0.722,
+          0.471
+        ],
+        "scale": 1.0
+      },
+      "particleProbability": 0.02,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:block.gravel.break",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:sand"
+        ],
+        "under": [
+          "minecraft:sandstone"
+        ],
+        "underwater": [
+          "minecraft:red_sand"
+        ],
+        "underwaterPatch": null,
+        "steep": [
+          "minecraft:terracotta"
+        ],
+        "peak": [
+          "minecraft:red_sandstone"
+        ],
+        "peakY": 175,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.7,
+            "blocks": [
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "min": -0.7,
+            "max": -0.55,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": 0.2,
+            "max": 0.55,
+            "blocks": [
+              "minecraft:red_sand"
+            ]
+          },
+          {
+            "min": 0.6,
+            "max": 9,
+            "blocks": [
+              "minecraft:terracotta"
+            ]
+          },
+          {
+            "min": -0.6,
+            "max": -0.3,
+            "blocks": [
+              "minecraft:red_sand"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 40,
+            "maxY": 62,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:sandstone"
+            ]
+          },
+          {
+            "minY": 10,
+            "maxY": 20,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:terracotta"
+            ]
+          },
+          {
+            "minY": 66,
+            "maxY": 69,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:orange_terracotta"
+            ]
+          },
+          {
+            "minY": 74,
+            "maxY": 76,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:white_terracotta"
+            ]
+          },
+          {
+            "minY": 81,
+            "maxY": 85,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:yellow_terracotta"
+            ]
+          },
+          {
+            "minY": 90,
+            "maxY": 92,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:brown_terracotta"
+            ]
+          },
+          {
+            "minY": 97,
+            "maxY": 101,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:red_terracotta"
+            ]
+          },
+          {
+            "minY": 108,
+            "maxY": 111,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:light_gray_terracotta"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:yucca_tree",
+        "biomeswevegone:mojave_desert_vegetation",
+        "biomeswevegone:palo_verde_trees",
+        "biomeswevegone:atacama_outback_vegetation",
+        "mysticsbiomes:patch_desert_grass",
+        "mysticsbiomes:patch_saguaro_cactus",
+        "mysticsbiomes:desert_shrub_checked"
+      ],
+      "vegetationDensity": 0.5,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:skeleton_skull"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 60,
+          "onBlocks": [
+            "minecraft:sand",
+            "minecraft:red_sand"
+          ]
+        },
+        {
+          "blocks": [
+            "minecraft:dead_bush"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:cactus"
+          ],
+          "tries": 4,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:sand",
+            "minecraft:red_sand"
+          ]
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:bone_block"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 30,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:sand",
+            "minecraft:red_sand"
+          ]
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:sandstone"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 6,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.108,
+        "nightFogDensity": 0.0,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.847,
+            0.722,
+            0.471
+          ],
+          "scale": 1.0
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 250.0,
+        "grassVariation": "#C8A060",
+        "foliageVariation": null,
+        "variationStrength": 0.35,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:rabbit",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:armadillo",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:camel",
+          "weight": 2,
+          "minCount": 1,
+          "maxCount": 1
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:llama",
+          "weight": 2,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    },
+    "flying": {
+      "terrain": {
+        "heightOffset": 34,
+        "upScale": 2.0,
+        "downScale": 0.4,
+        "elevationVariation": 24.0,
+        "ruggedness": 0.175,
+        "variationScale": 280,
+        "terraceStep": 16,
+        "terraceStrength": 0.15,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.3,
+      "downfall": 0.5,
+      "hasPrecipitation": true,
+      "grassColor": "#9AD8B0",
+      "foliageColor": "#8FD0C0",
+      "waterColor": "#6FC8FF",
+      "waterFogColor": "#B8E0FF",
+      "skyColor": "#6AB8FF",
+      "fogColor": "#E0F0FF",
+      "particle": {
+        "type": "minecraft:cloud"
+      },
+      "particleProbability": 0.005,
+      "ambientLoop": "winterlanddimensions:ambient.wind",
+      "additionsSound": "minecraft:entity.phantom.flap",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": null,
+        "steep": null,
+        "peak": [
+          "minecraft:snow_block"
+        ],
+        "peakY": 215,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.6,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": 0.6,
+            "max": 9,
+            "blocks": [
+              "minecraft:gravel"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 60,
+            "maxY": 90,
+            "noiseMin": 0.1,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:calcite"
+            ]
+          },
+          {
+            "minY": 30,
+            "maxY": 45,
+            "noiseMin": 0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:diorite"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:skyris_trees",
+        "biomeswevegone:sparse_blue_spruce_trees",
+        "biomeswevegone:foxgloves",
+        "biomeswevegone:crocus",
+        "mysticsbiomes:white_cherry_tree_checked",
+        "mysticsbiomes:patch_tall_beach_grass"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:white_tulip",
+            "minecraft:oxeye_daisy"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:calcite"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 6
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:calcite"
+          ],
+          "tries": 2,
+          "spread": 5,
+          "rarity": 6,
+          "minHeight": 3,
+          "maxHeight": 7
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:flowering_azalea",
+            "minecraft:azalea"
+          ],
+          "tries": 4,
+          "spread": 5,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:grass_block",
+            "minecraft:moss_block",
+            "minecraft:dirt",
+            "minecraft:podzol"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:cornflower"
+          ],
+          "tries": 10,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.0,
+        "nightFogDensity": 0.0,
+        "nightParticle": {
+          "type": "minecraft:end_rod"
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 260.0,
+        "grassVariation": "#B0E8C0",
+        "foliageVariation": "#A0D8B0",
+        "variationStrength": 0.3,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:rabbit",
+          "weight": 4,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:llama",
+          "weight": 4,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:chicken",
+          "weight": 5,
+          "minCount": 2,
+          "maxCount": 4
+        }
+      ]
+    },
+    "psychic": {
+      "terrain": {
+        "heightOffset": 8,
+        "upScale": 0.6,
+        "downScale": 0.35,
+        "elevationVariation": 12.0,
+        "ruggedness": 0.125,
+        "variationScale": 220,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.6,
+      "downfall": 0.3,
+      "hasPrecipitation": false,
+      "grassColor": "#B080E0",
+      "foliageColor": "#C050C0",
+      "waterColor": "#7A6AE8",
+      "waterFogColor": "#6A4AA8",
+      "skyColor": "#D090D8",
+      "fogColor": "#C8A8E8",
+      "particle": {
+        "type": "minecraft:reverse_portal"
+      },
+      "particleProbability": 0.006,
+      "ambientLoop": "minecraft:ambient.warped_forest.loop",
+      "additionsSound": "minecraft:ambient.warped_forest.additions",
+      "moodSound": "minecraft:ambient.warped_forest.mood",
+      "surface": {
+        "top": [
+          "minecraft:mycelium"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:clay"
+        ],
+        "underwaterPatch": [
+          "minecraft:calcite"
+        ],
+        "steep": null,
+        "peak": [
+          "minecraft:amethyst_block"
+        ],
+        "peakY": 160,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.8,
+            "blocks": [
+              "biomeswevegone:purple_sand",
+              "minecraft:mycelium"
+            ]
+          },
+          {
+            "min": -0.2,
+            "max": 0.2,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.2,
+            "max": 0.5,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "min": 0.6,
+            "max": 0.8,
+            "blocks": [
+              "minecraft:calcite"
+            ]
+          },
+          {
+            "min": 0.85,
+            "max": 9,
+            "blocks": [
+              "minecraft:amethyst_block"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 0,
+            "maxY": 12,
+            "noiseMin": 0.3,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:amethyst_block"
+            ]
+          },
+          {
+            "minY": 12,
+            "maxY": 24,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:calcite"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:enchanted_trees",
+        "biomeswevegone:cyan_rose",
+        "biomeswevegone:flower_patches",
+        "mysticsbiomes:lavender_tree_checked",
+        "mysticsbiomes:flower_lavender"
+      ],
+      "vegetationDensity": 0.5,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:small_amethyst_bud"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "blocks": [
+            "minecraft:amethyst_cluster"
+          ],
+          "tries": 4,
+          "spread": 3,
+          "rarity": 8
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:amethyst_block"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 8,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:crying_obsidian"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 14,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:end_rod"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 30,
+          "minHeight": 1,
+          "maxHeight": 1
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:warped_roots",
+            "minecraft:warped_fungus"
+          ],
+          "tries": 6,
+          "spread": 5,
+          "rarity": 6,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:mycelium"
+          ]
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.09,
+        "nightFogDensity": 0.0,
+        "nightParticle": {
+          "type": "minecraft:portal"
+        },
+        "nightParticleCount": 5,
+        "cloudHeight": 192.0,
+        "grassVariation": "#C090F0",
+        "foliageVariation": "#D080E0",
+        "variationStrength": 0.45,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:mooshroom",
+          "weight": 4,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    },
+    "bug": {
+      "terrain": {
+        "heightOffset": 6,
+        "upScale": 0.7,
+        "downScale": 0.3,
+        "elevationVariation": 9.6,
+        "ruggedness": 0.1,
+        "variationScale": 240,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.95,
+      "downfall": 1.0,
+      "hasPrecipitation": true,
+      "grassColor": "#B4D82A",
+      "foliageColor": "#8FD030",
+      "waterColor": "#A6B91A",
+      "waterFogColor": "#3E4A0A",
+      "skyColor": "#8AC0D8",
+      "fogColor": "#B0D8A0",
+      "particle": {
+        "type": "minecraft:spore_blossom_air"
+      },
+      "particleProbability": 0.012,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:block.beehive.work",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:podzol"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:mud"
+        ],
+        "underwaterPatch": null,
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.7,
+            "blocks": [
+              "minecraft:mud"
+            ]
+          },
+          {
+            "min": -0.3,
+            "max": 0.2,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.6,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "min": 0.75,
+            "max": 9,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 30,
+            "maxY": 45,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "minY": 50,
+            "maxY": 60,
+            "noiseMin": -0.1,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:rooted_dirt"
+            ]
+          },
+          {
+            "minY": 10,
+            "maxY": 20,
+            "noiseMin": 0.3,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:clay"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:jacaranda_trees",
+        "biomeswevegone:huge_mushrooms",
+        "biomeswevegone:leaf_pile",
+        "biomeswevegone:jungle_flowers",
+        "mysticsbiomes:flower_milkweed",
+        "mysticsbiomes:strawberry_tree_checked",
+        "mysticsbiomes:hydrangea_bush_checked",
+        "mysticsbiomes:patch_grass_dense"
+      ],
+      "vegetationDensity": 0.9,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:sweet_berry_bush"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "blocks": [
+            "minecraft:moss_carpet"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:large_fern"
+          ],
+          "tries": 10,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:flowering_azalea",
+            "minecraft:azalea"
+          ],
+          "tries": 4,
+          "spread": 5,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:grass_block",
+            "minecraft:moss_block",
+            "minecraft:dirt",
+            "minecraft:podzol"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:brown_mushroom",
+            "minecraft:red_mushroom"
+          ],
+          "tries": 10,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:fern"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.048,
+        "nightFogDensity": 0.12,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.91,
+            0.973,
+            0.376
+          ],
+          "scale": 0.5
+        },
+        "nightParticleCount": 4,
+        "cloudHeight": 192.0,
+        "grassVariation": "#C8E030",
+        "foliageVariation": "#A8D020",
+        "variationStrength": 0.35,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:parrot",
+          "weight": 4,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "axolotls",
+          "type": "minecraft:axolotl",
+          "weight": 8,
+          "minCount": 3,
+          "maxCount": 5
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:bee",
+          "weight": 8,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:frog",
+          "weight": 4,
+          "minCount": 1,
+          "maxCount": 3
+        }
+      ]
+    },
+    "rock": {
+      "terrain": {
+        "heightOffset": 20,
+        "upScale": 1.6,
+        "downScale": 0.35,
+        "terraceStep": 9,
+        "terraceStrength": 0.42,
+        "elevationVariation": 18.0,
+        "ruggedness": 0.15,
+        "variationScale": 220,
+        "maxWaterDepth": 0,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.7,
+      "downfall": 0.2,
+      "hasPrecipitation": true,
+      "grassColor": "#8E9A78",
+      "foliageColor": "#76805A",
+      "waterColor": "#607088",
+      "waterFogColor": "#6A7480",
+      "skyColor": "#A0AABA",
+      "fogColor": "#B4AEA4",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.604,
+          0.58,
+          0.533
+        ],
+        "scale": 1.0
+      },
+      "particleProbability": 0.004,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:block.gravel.break",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "biomeswevegone:rocky_stone",
+          "minecraft:stone"
+        ],
+        "under": [
+          "minecraft:stone"
+        ],
+        "underwater": [
+          "minecraft:stone"
+        ],
+        "underwaterPatch": null,
+        "steep": [
+          "minecraft:tuff"
+        ],
+        "peak": [
+          "minecraft:andesite"
+        ],
+        "peakY": 205,
+        "lowTop": [
+          "minecraft:gravel"
+        ],
+        "lowY": 66,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.35,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": -0.35,
+            "max": -0.2,
+            "blocks": [
+              "minecraft:dirt"
+            ]
+          },
+          {
+            "min": -0.2,
+            "max": -0.05,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.05,
+            "max": 0.25,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          },
+          {
+            "min": 0.25,
+            "max": 0.4,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "min": 0.4,
+            "max": 0.52,
+            "blocks": [
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "min": 0.52,
+            "max": 0.62,
+            "blocks": [
+              "minecraft:rooted_dirt"
+            ]
+          },
+          {
+            "min": 0.62,
+            "max": 0.74,
+            "blocks": [
+              "minecraft:diorite"
+            ]
+          },
+          {
+            "min": 0.85,
+            "max": 9,
+            "blocks": [
+              "minecraft:cobblestone"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 0,
+            "maxY": 60,
+            "noiseMin": -0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "minY": 75,
+            "maxY": 82,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          },
+          {
+            "minY": 100,
+            "maxY": 106,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:calcite"
+            ]
+          },
+          {
+            "minY": 125,
+            "maxY": 133,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "minY": 150,
+            "maxY": 156,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:diorite"
+            ]
+          },
+          {
+            "minY": -30,
+            "maxY": -10,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:dripstone_block"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:stone_boulder",
+        "biomeswevegone:rocky_stone_boulder",
+        "biomeswevegone:windswept_boulder",
+        "biomeswevegone:dripstone_rounded_rock",
+        "biomeswevegone:shrub",
+        "mysticsbiomes:desert_shrub_checked"
+      ],
+      "vegetationDensity": 0.6,
+      "decorations": [
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:cobblestone"
+          ],
+          "tries": 2,
+          "spread": 1,
+          "rarity": 3
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:andesite"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:tuff"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 5
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:pointed_dripstone"
+          ],
+          "tries": 10,
+          "spread": 4,
+          "rarity": 4,
+          "onBlocks": [
+            "minecraft:stone",
+            "minecraft:tuff",
+            "minecraft:andesite",
+            "biomeswevegone:rocky_stone"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:dead_bush"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:gravel"
+          ],
+          "tries": 10,
+          "spread": 3,
+          "rarity": 3,
+          "onBlocks": [
+            "minecraft:stone",
+            "biomeswevegone:rocky_stone"
+          ]
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:tuff"
+          ],
+          "tries": 2,
+          "spread": 4,
+          "rarity": 7,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:cobweb"
+          ],
+          "tries": 1,
+          "spread": 2,
+          "rarity": 40,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.072,
+        "nightFogDensity": 0.108,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.62,
+            0.6,
+            0.56
+          ],
+          "scale": 0.7
+        },
+        "nightParticleCount": 1,
+        "cloudHeight": 215.0,
+        "grassVariation": "#A8A078",
+        "foliageVariation": "#8A8458",
+        "variationStrength": 0.4,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:goat",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 3
+        },
+        {
+          "category": "ambient",
+          "type": "minecraft:bat",
+          "weight": 8,
+          "minCount": 3,
+          "maxCount": 6
+        }
+      ]
+    },
+    "ghost": {
+      "terrain": {
+        "heightOffset": 6,
+        "upScale": 0.6,
+        "downScale": 0.3,
+        "elevationVariation": 10.8,
+        "ruggedness": 0.1,
+        "variationScale": 220,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.4,
+      "downfall": 0.4,
+      "hasPrecipitation": true,
+      "grassColor": "#6A6A9A",
+      "foliageColor": "#4A2A6A",
+      "waterColor": "#3A2A6A",
+      "waterFogColor": "#120A24",
+      "skyColor": "#2A2448",
+      "fogColor": "#3A2A52",
+      "particle": {
+        "type": "minecraft:soul"
+      },
+      "particleProbability": 0.003,
+      "ambientLoop": "minecraft:ambient.soul_sand_valley.loop",
+      "additionsSound": "minecraft:ambient.soul_sand_valley.additions",
+      "moodSound": "minecraft:ambient.soul_sand_valley.mood",
+      "surface": {
+        "top": [
+          "minecraft:podzol"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:mud"
+        ],
+        "underwaterPatch": [
+          "minecraft:soul_sand"
+        ],
+        "steep": null,
+        "peak": [
+          "minecraft:soul_soil"
+        ],
+        "peakY": 150,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.75,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "min": 0.2,
+            "max": 0.5,
+            "blocks": [
+              "minecraft:mycelium"
+            ]
+          },
+          {
+            "min": 0.5,
+            "max": 0.8,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": 0.75,
+            "max": 9.0,
+            "blocks": [
+              "minecraft:soul_sand"
+            ]
+          }
+        ],
+        "shore": [
+          "minecraft:soul_soil"
+        ],
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 10,
+            "maxY": 30,
+            "noiseMin": 0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:soul_soil"
+            ]
+          },
+          {
+            "minY": -30,
+            "maxY": -10,
+            "noiseMin": 0.4,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:soul_sand"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:ebony_trees",
+        "biomeswevegone:leaf_pile",
+        "biomeswevegone:huge_mushrooms",
+        "mysticsbiomes:patch_fern"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:cobweb"
+          ],
+          "tries": 6,
+          "spread": 4,
+          "rarity": 4
+        },
+        {
+          "blocks": [
+            "minecraft:spruce_log"
+          ],
+          "tries": 2,
+          "spread": 3,
+          "rarity": 6
+        },
+        {
+          "blocks": [
+            "minecraft:soul_lantern"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 50
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:stripped_spruce_log"
+          ],
+          "tries": 3,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 5,
+          "onBlocks": [
+            "minecraft:podzol",
+            "minecraft:soul_soil",
+            "minecraft:coarse_dirt",
+            "minecraft:grass_block"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:soul_fire"
+          ],
+          "tries": 6,
+          "spread": 4,
+          "rarity": 6,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:soul_soil",
+            "minecraft:soul_sand"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:skeleton_skull"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 40,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:podzol",
+            "minecraft:soul_soil",
+            "minecraft:coarse_dirt"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:candle"
+          ],
+          "tries": 2,
+          "spread": 3,
+          "rarity": 25,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.2,
+        "nightFogDensity": 0.3,
+        "nightParticle": {
+          "type": "minecraft:soul"
+        },
+        "nightParticleCount": 2,
+        "cloudHeight": 130.0,
+        "grassVariation": "#4A4A7A",
+        "foliageVariation": "#3A3A60",
+        "variationStrength": 0.4,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "ambient",
+          "type": "minecraft:bat",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 8
+        }
+      ]
+    },
+    "dragon": {
+      "terrain": {
+        "heightOffset": 40,
+        "upScale": 2.0,
+        "downScale": 0.4,
+        "elevationVariation": 26.4,
+        "ruggedness": 0.225,
+        "variationScale": 300,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.25,
+      "downfall": 0.6,
+      "hasPrecipitation": true,
+      "grassColor": "#2A7A6A",
+      "foliageColor": "#1E5A5A",
+      "waterColor": "#2A3AB8",
+      "waterFogColor": "#14205A",
+      "skyColor": "#3050A8",
+      "fogColor": "#6A7488",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.353,
+          0.471,
+          0.847
+        ],
+        "scale": 0.9
+      },
+      "particleProbability": 0.004,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:ambient.basalt_deltas.additions",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:stone"
+        ],
+        "underwater": [
+          "minecraft:stone"
+        ],
+        "underwaterPatch": null,
+        "steep": [
+          "minecraft:deepslate"
+        ],
+        "peak": [
+          "minecraft:snow_block"
+        ],
+        "peakY": 160,
+        "lowTop": [
+          "minecraft:grass_block"
+        ],
+        "lowY": 100,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.7,
+            "blocks": [
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.55,
+            "blocks": [
+              "minecraft:deepslate"
+            ]
+          },
+          {
+            "min": 0.55,
+            "max": 0.75,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          },
+          {
+            "min": 0.55,
+            "max": 0.75,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "min": 0.75,
+            "max": 9,
+            "blocks": [
+              "minecraft:mossy_cobblestone"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": -40,
+            "maxY": 0,
+            "noiseMin": -0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:deepslate"
+            ]
+          },
+          {
+            "minY": 50,
+            "maxY": 70,
+            "noiseMin": 0.75,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:emerald_ore"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:redwood_trees",
+        "biomeswevegone:sparse_spruce_trees",
+        "mysticsbiomes:patch_spring_bamboo",
+        "mysticsbiomes:pink_cherry_tree_checked"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:large_fern"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "blocks": [
+            "minecraft:mossy_cobblestone"
+          ],
+          "tries": 4,
+          "spread": 3,
+          "rarity": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:mossy_cobblestone"
+          ],
+          "tries": 2,
+          "spread": 1,
+          "rarity": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:obsidian"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 12,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:dark_prismarine"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 14,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:moss_carpet"
+          ],
+          "tries": 14,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:spruce_log"
+          ],
+          "tries": 2,
+          "spread": 5,
+          "rarity": 8,
+          "minHeight": 1,
+          "maxHeight": 2
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.168,
+        "nightFogDensity": 0.21,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.376,
+            0.502,
+            0.941
+          ],
+          "scale": 0.9
+        },
+        "nightParticleCount": 3,
+        "cloudHeight": 300.0,
+        "grassVariation": "#207060",
+        "foliageVariation": "#185A50",
+        "variationStrength": 0.45,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:goat",
+          "weight": 3,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:wolf",
+          "weight": 3,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    },
+    "dark": {
+      "terrain": {
+        "heightOffset": 8,
+        "upScale": 0.8,
+        "downScale": 0.3,
+        "elevationVariation": 12.0,
+        "ruggedness": 0.1,
+        "variationScale": 240,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.7,
+      "downfall": 0.6,
+      "hasPrecipitation": true,
+      "grassColor": "#2E3A2A",
+      "foliageColor": "#1A2418",
+      "waterColor": "#1A1424",
+      "waterFogColor": "#2A2430",
+      "skyColor": "#2A2E3A",
+      "fogColor": "#2A2A2A",
+      "particle": {
+        "type": "minecraft:ash"
+      },
+      "particleProbability": 0.015,
+      "ambientLoop": "minecraft:ambient.crimson_forest.loop",
+      "additionsSound": "minecraft:ambient.crimson_forest.additions",
+      "moodSound": "minecraft:ambient.crimson_forest.mood",
+      "surface": {
+        "top": [
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:mud"
+        ],
+        "underwaterPatch": null,
+        "steep": null,
+        "peak": null,
+        "peakY": 256,
+        "lowTop": null,
+        "lowY": 65,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.55,
+            "blocks": [
+              "minecraft:podzol"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.5,
+            "blocks": [
+              "minecraft:coarse_dirt"
+            ]
+          },
+          {
+            "min": 0.8,
+            "max": 9,
+            "blocks": [
+              "minecraft:podzol"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": -20,
+            "maxY": 10,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:blackstone"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:black_forest_trees",
+        "biomeswevegone:black_rose",
+        "mysticsbiomes:patch_large_fern",
+        "mysticsbiomes:patch_pumpkins"
+      ],
+      "vegetationDensity": 0.9,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:dark_oak_log"
+          ],
+          "tries": 2,
+          "spread": 3,
+          "rarity": 5
+        },
+        {
+          "blocks": [
+            "minecraft:brown_mushroom"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 3
+        },
+        {
+          "type": "column",
+          "blocks": [
+            "minecraft:stripped_dark_oak_log"
+          ],
+          "tries": 2,
+          "spread": 6,
+          "rarity": 5,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:podzol",
+            "minecraft:grass_block",
+            "minecraft:coarse_dirt"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:jack_o_lantern"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 40,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:podzol",
+            "minecraft:grass_block",
+            "minecraft:coarse_dirt"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:sweet_berry_bush"
+          ],
+          "tries": 10,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:grass_block",
+            "biomeswevegone:lush_grass_block",
+            "minecraft:podzol",
+            "minecraft:coarse_dirt"
+          ]
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:dead_bush"
+          ],
+          "tries": 8,
+          "spread": 5,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:cobweb"
+          ],
+          "tries": 2,
+          "spread": 3,
+          "rarity": 20,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.2,
+        "nightFogDensity": 0.3,
+        "nightParticle": {
+          "type": "minecraft:ash"
+        },
+        "nightParticleCount": 5,
+        "cloudHeight": 170.0,
+        "grassVariation": "#22301E",
+        "foliageVariation": "#1C2818",
+        "variationStrength": 0.4,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "ambient",
+          "type": "minecraft:bat",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 8
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:fox",
+          "weight": 8,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:rabbit",
+          "weight": 3,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    },
+    "steel": {
+      "terrain": {
+        "heightOffset": 14,
+        "upScale": 1.5,
+        "downScale": 0.35,
+        "elevationVariation": 19.2,
+        "ruggedness": 0.15,
+        "variationScale": 220,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.5,
+      "downfall": 0.4,
+      "hasPrecipitation": true,
+      "grassColor": "#8E9090",
+      "foliageColor": "#7E8282",
+      "waterColor": "#4A7AA8",
+      "waterFogColor": "#9AA8B8",
+      "skyColor": "#8A96A6",
+      "fogColor": "#B4B8BC",
+      "particle": {
+        "type": "minecraft:dust",
+        "color": [
+          0.784,
+          0.816,
+          0.847
+        ],
+        "scale": 0.8
+      },
+      "particleProbability": 0.006,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:block.chain.step",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:stone"
+        ],
+        "underwater": [
+          "minecraft:stone"
+        ],
+        "underwaterPatch": null,
+        "steep": [
+          "minecraft:andesite"
+        ],
+        "peak": [
+          "minecraft:snow_block"
+        ],
+        "peakY": 210,
+        "lowTop": null,
+        "lowY": -64,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.45,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": -0.45,
+            "max": -0.2,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "min": -0.2,
+            "max": 0.05,
+            "blocks": [
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.05,
+            "max": 0.3,
+            "blocks": [
+              "minecraft:smooth_basalt"
+            ]
+          },
+          {
+            "min": 0.3,
+            "max": 0.45,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          },
+          {
+            "min": 0.45,
+            "max": 0.7,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "min": 0.7,
+            "max": 9,
+            "blocks": [
+              "minecraft:basalt"
+            ]
+          }
+        ],
+        "shore": null,
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": -20,
+            "maxY": 0,
+            "noiseMin": 0.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          },
+          {
+            "minY": 20,
+            "maxY": 40,
+            "noiseMin": 0.8,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:iron_ore"
+            ]
+          },
+          {
+            "minY": 90,
+            "maxY": 95,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:andesite"
+            ]
+          },
+          {
+            "minY": 120,
+            "maxY": 124,
+            "noiseMin": -9.0,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:tuff"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:ironwood_plateau_trees",
+        "biomeswevegone:ironwood_ground_trees",
+        "biomeswevegone:ironwood_plateau_patch_grass_world_surface",
+        "mysticsbiomes:patch_grass_light"
+      ],
+      "vegetationDensity": 1.0,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:cobblestone",
+            "minecraft:andesite"
+          ],
+          "tries": 6,
+          "spread": 3,
+          "rarity": 3
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:smooth_basalt"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 5
+        },
+        {
+          "type": "rock",
+          "blocks": [
+            "minecraft:deepslate"
+          ],
+          "tries": 1,
+          "spread": 1,
+          "rarity": 5,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:gravel"
+          ],
+          "tries": 8,
+          "spread": 3,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4,
+          "onBlocks": [
+            "minecraft:stone",
+            "minecraft:andesite"
+          ]
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.072,
+        "nightFogDensity": 0.12,
+        "nightParticle": {
+          "type": "minecraft:dust",
+          "color": [
+            0.784,
+            0.816,
+            0.847
+          ],
+          "scale": 0.7
+        },
+        "nightParticleCount": 3,
+        "cloudHeight": 230.0,
+        "grassVariation": "#A4A6A6",
+        "foliageVariation": "#9A9C9C",
+        "variationStrength": 0.3,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:goat",
+          "weight": 4,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "category": "ambient",
+          "type": "minecraft:bat",
+          "weight": 8,
+          "minCount": 3,
+          "maxCount": 6
+        }
+      ]
+    },
+    "fairy": {
+      "terrain": {
+        "heightOffset": 6,
+        "upScale": 0.5,
+        "downScale": 0.3,
+        "elevationVariation": 12.0,
+        "ruggedness": 0.075,
+        "variationScale": 320,
+        "maxWaterDepth": 4,
+        "lakeChance": 0.0
+      },
+      "temperature": 0.7,
+      "downfall": 0.6,
+      "hasPrecipitation": true,
+      "grassColor": "#A8E8C0",
+      "foliageColor": "#F0B0D0",
+      "waterColor": "#C0B8F0",
+      "waterFogColor": "#F8C8E0",
+      "skyColor": "#E8D0F0",
+      "fogColor": "#F8E0EC",
+      "particle": {
+        "type": "minecraft:cherry_leaves"
+      },
+      "particleProbability": 0.01,
+      "ambientLoop": null,
+      "additionsSound": "minecraft:block.amethyst_block.chime",
+      "moodSound": "minecraft:ambient.cave",
+      "surface": {
+        "top": [
+          "biomeswevegone:lush_grass_block",
+          "minecraft:grass_block"
+        ],
+        "under": [
+          "minecraft:dirt"
+        ],
+        "underwater": [
+          "minecraft:sand"
+        ],
+        "underwaterPatch": null,
+        "steep": null,
+        "peak": [
+          "minecraft:calcite"
+        ],
+        "peakY": 165,
+        "lowTop": [
+          "minecraft:moss_block"
+        ],
+        "lowY": 65,
+        "patches": [
+          {
+            "min": -1.0,
+            "max": -0.85,
+            "blocks": [
+              "biomeswevegone:pink_sand",
+              "minecraft:grass_block"
+            ]
+          },
+          {
+            "min": 0.4,
+            "max": 0.6,
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          },
+          {
+            "min": 0.75,
+            "max": 0.85,
+            "blocks": [
+              "minecraft:calcite"
+            ]
+          },
+          {
+            "min": 0.92,
+            "max": 9,
+            "blocks": [
+              "minecraft:amethyst_block"
+            ]
+          }
+        ],
+        "shore": [
+          "minecraft:calcite",
+          "minecraft:sand"
+        ],
+        "shoreHeight": 1,
+        "strata": [
+          {
+            "minY": 30,
+            "maxY": 50,
+            "noiseMin": 0.2,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:calcite"
+            ]
+          },
+          {
+            "minY": 0,
+            "maxY": 12,
+            "noiseMin": 0.6,
+            "noiseMax": 9.0,
+            "blocks": [
+              "minecraft:amethyst_block"
+            ]
+          }
+        ]
+      },
+      "modFeatures": [
+        "biomeswevegone:white_sakura_trees",
+        "biomeswevegone:sakura_petals",
+        "biomeswevegone:rose",
+        "biomeswevegone:blue_rose_bush",
+        "biomeswevegone:lollipop_flowers",
+        "mysticsbiomes:pink_cherry_tree_checked",
+        "mysticsbiomes:peony_bush_checked",
+        "mysticsbiomes:flower_pink_tulip",
+        "mysticsbiomes:flower_white_tulip",
+        "mysticsbiomes:vanilla_tree_checked",
+        "mysticsbiomes:flower_wildflower"
+      ],
+      "vegetationDensity": 0.75,
+      "decorations": [
+        {
+          "blocks": [
+            "minecraft:pink_petals"
+          ],
+          "tries": 32,
+          "spread": 6,
+          "rarity": 1
+        },
+        {
+          "blocks": [
+            "minecraft:lily_of_the_valley",
+            "minecraft:allium"
+          ],
+          "tries": 24,
+          "spread": 6,
+          "rarity": 2
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:peony"
+          ],
+          "tries": 10,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:rose_bush"
+          ],
+          "tries": 8,
+          "spread": 6,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:lilac"
+          ],
+          "tries": 8,
+          "spread": 6,
+          "rarity": 4,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:torchflower"
+          ],
+          "tries": 4,
+          "spread": 4,
+          "rarity": 8,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:pink_tulip",
+            "minecraft:white_tulip"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        },
+        {
+          "type": "patch",
+          "blocks": [
+            "minecraft:oxeye_daisy",
+            "minecraft:azure_bluet"
+          ],
+          "tries": 12,
+          "spread": 6,
+          "rarity": 3,
+          "minHeight": 2,
+          "maxHeight": 4
+        }
+      ],
+      "visuals": {
+        "fogDensity": 0.036,
+        "nightFogDensity": 0.072,
+        "nightParticle": {
+          "type": "minecraft:glow"
+        },
+        "nightParticleCount": 3,
+        "cloudHeight": 192.0,
+        "grassVariation": "#F0B8E0",
+        "foliageVariation": "#F8C0E8",
+        "variationStrength": 0.55,
+        "variationScale": 0.012
+      },
+      "extraSpawners": [
+        {
+          "category": "creature",
+          "type": "minecraft:rabbit",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:bee",
+          "weight": 8,
+          "minCount": 2,
+          "maxCount": 3
+        },
+        {
+          "category": "creature",
+          "type": "minecraft:sheep",
+          "weight": 4,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    }
+  }
+}

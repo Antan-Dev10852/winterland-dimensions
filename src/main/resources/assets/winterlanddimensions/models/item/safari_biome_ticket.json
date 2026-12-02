@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "winterlanddimensions:item/safari_biome_ticket" } }

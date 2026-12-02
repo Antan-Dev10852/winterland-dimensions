@@ -1,0 +1,14 @@
+{
+  "type": "winterlanddimensions:primordial_winter",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "winterlanddimensions:winter",
+      "delegate": {
+        "type": "minecraft:multi_noise",
+        "preset": "minecraft:overworld"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ambient.wind": {
+    "subtitle": "subtitles.winterlanddimensions.ambient.wind",
+    "sounds": [ { "name": "minecraft:item/elytra/elytra_loop", "stream": false, "volume": 0.6 } ]
+  }
+}
